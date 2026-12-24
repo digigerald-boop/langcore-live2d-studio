@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "echidna",
+  "creator": {
+    "name": "digigerald-boop",
+    "url": "https://github.com/digigerald-boop"
+  },
+  "order": 100,
+  "accent": "#45B87A",
+  "assetBase": "./characters/echidna",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    },
+    "eyeGaze": {
+      "irisX": 2.8,
+      "irisUpY": 1.6,
+      "irisDownY": 1.8,
+      "pupilX": 3.2,
+      "pupilUpY": 1.8,
+      "pupilDownY": 2,
+      "highlightMainX": 3.4,
+      "highlightMainY": 2,
+      "highlightSubX": 2.2,
+      "highlightSubY": 1.4
+    }
+  },
+  "license": "All-Rights-Reserved-Personal-Use",
+  "i18n": {
+    "zh-CN": {
+      "name": "艾姬多娜",
+      "studioTitle": "艾姬多娜 Studio",
+      "tagline": "银发绿蝶哥特长裙 · 34 件原生透明精模",
+      "featureHint": "立体解析转头、银白羽毛睫毛、双段长发与鱼尾长裙摆动物理",
+      "keywords": "艾姬多娜 echidna 魔女 银发 白发 蝴蝶 发饰 哥特 长裙 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "艾姬多娜",
+      "studioTitle": "艾姬多娜 Studio",
+      "tagline": "銀髮綠蝶哥德長裙 · 34 件原生透明精模",
+      "featureHint": "立體解析轉頭、銀白羽毛睫毛、雙段長髮與魚尾長裙擺盪物理",
+      "keywords": "艾姬多娜 echidna 魔女 銀髮 白髮 蝴蝶 髮飾 哥德 長裙 換角色 switch character"
+    },
+    "en": {
+      "name": "Echidna",
+      "studioTitle": "Echidna Studio",
+      "tagline": "Silver-Haired Gothic Gown · 34 Native RGBA Parts",
+      "featureHint": "Analytic 3D head turn, silver feathery lashes, butterfly hairpin & flowing hair/gown physics",
+      "keywords": "echidna witch silver hair white hair butterfly hairpin gothic dress gown switch character"
+    },
+    "ja": {
+      "name": "エキドナ",
+      "studioTitle": "エキドナ Studio",
+      "tagline": "銀髪と翠蝶のゴシックドレス · 34パーツ精密モデル",
+      "featureHint": "立体フェイスターン、白銀まつ毛、蝶の髪飾りと長髪・ロングドレス物理連動",
+      "keywords": "エキドナ echidna 魔女 銀髪 白髪 蝶 髪飾り ゴシック ドレス キャラ切替"
+    },
+    "ko": {
+      "name": "에키드나",
+      "studioTitle": "에키드나 Studio",
+      "tagline": "은발과 초록 나비 고딕 드레스 · 34파츠 정밀 모델",
+      "featureHint": "입체 헤드 턴, 은빛 속눈썹, 나비 머리핀과 긴 머리·롱드레스 물리 연동",
+      "keywords": "에키드나 echidna 마녀 은발 백발 나비 머리핀 고딕 드레스 캐릭터 전환"
+    }
+  }
+}
